@@ -1,5 +1,6 @@
 import ContadorComponent from "./components/ContadorComponent";
 import FormularioComponent from "./components/FormularioComponent";
+import UsuariosComponent from "./components/UsuariosComponent";
 
 const HooksApp = () => {
   return (
@@ -7,7 +8,8 @@ const HooksApp = () => {
       <h1>Aplicacion de Hooks</h1>
       <hr />
       {/* <ContadorComponent></ContadorComponent> */}
-      <FormularioComponent></FormularioComponent>
+      {/* <FormularioComponent></FormularioComponent> */}
+      <UsuariosComponent />
     </>
   );
 };
