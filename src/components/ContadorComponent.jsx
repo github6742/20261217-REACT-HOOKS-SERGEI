@@ -1,11 +1,32 @@
+import { useCounter } from "../hooks/useCounter";
+
 const ContadorComponent = () => {
-  console.log("contador");
+  const { contador, incrementar, decrementar, resetear } = useCounter(0);
+
   return (
     <>
-      <h1>Contador: 0</h1>
-      <button onClick={() => incrementar()}>+1</button>
-      <button onClick={() => resetear()}>Reset</button>
-      <button onClick={() => decrementar()}>-1</button>
+      <h1>Contador: {contador}</h1>
+      <button
+        type="button"
+        className="btn btn-primary"
+        onClick={() => incrementar(1)}
+      >
+        +1
+      </button>
+      <button
+        type="button"
+        className="btn btn-danger"
+        onClick={() => resetear()}
+      >
+        Reset
+      </button>
+      <button
+        type="button"
+        className="btn btn-primary"
+        onClick={() => decrementar(1, false)}
+      >
+        -1
+      </button>
     </>
   );
 };

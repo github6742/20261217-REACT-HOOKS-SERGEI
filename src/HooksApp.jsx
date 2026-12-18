@@ -1,4 +1,3 @@
-import React from "react";
 import ContadorComponent from "./components/ContadorComponent";
 
 const HooksApp = () => {
