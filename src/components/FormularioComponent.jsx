@@ -1,6 +1,10 @@
+import { useEffect } from "react";
 import useForm from "../hooks/useForm";
+import { useRef } from "react";
 
 const FormularioComponent = () => {
+  const focusRef = useRef();
+  console.log(focusRef);
   const initialForm = {
     userName: "",
     email: "",
@@ -13,6 +17,10 @@ const FormularioComponent = () => {
     event.preventDefault();
     console.log(formState);
   };
+
+  useEffect(() => {
+    focusRef.current.focus();
+  }, []);
 
   return (
     <form onSubmit={onSubmitl}>
@@ -47,6 +55,7 @@ const FormularioComponent = () => {
           Password
         </label>
         <input
+          ref={focusRef}
           type="password"
           className="form-control"
           name="password"

@@ -8,8 +8,8 @@ const HooksApp = () => {
       <h1>Aplicacion de Hooks</h1>
       <hr />
       {/* <ContadorComponent></ContadorComponent> */}
-      {/* <FormularioComponent></FormularioComponent> */}
-      <UsuariosComponent />
+      <FormularioComponent></FormularioComponent>
+      {/* <UsuariosComponent /> */}
     </>
   );
 };
