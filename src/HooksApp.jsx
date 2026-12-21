@@ -2,6 +2,7 @@ import CalculosPesados from "./components/CalculosPesados";
 import CallbackComponent from "./components/CallbackComponent";
 import ContadorComponent from "./components/ContadorComponent";
 import FormularioComponent from "./components/FormularioComponent";
+import { ListaTareas } from "./components/ListaTareas";
 import UsuariosComponent from "./components/UsuariosComponent";
 
 const HooksApp = () => {
@@ -13,7 +14,8 @@ const HooksApp = () => {
       {/* <FormularioComponent></FormularioComponent> */}
       {/* <UsuariosComponent /> */}
       {/* <CalculosPesados /> */}
-      <CallbackComponent />
+      {/* <CallbackComponent /> */}
+      {<ListaTareas />}
     </>
   );
 };
